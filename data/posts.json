@@ -1,0 +1,78 @@
+[
+  {
+    "id": "204b57fe-ebca-4f72-84b5-cf1b2c245875",
+    "createdAt": "2026-07-29T09:28:11.542Z",
+    "status": "published",
+    "title": "Du Lịch",
+    "content": "Du Lịch\n\nNội dung này được chuẩn bị dành cho khách hàng Việt Nam từ 22-40 tuổi.\n\nNhắn tin để nhận tư vấn",
+    "hashtags": [
+      "#Lich",
+      "#CapNhat"
+    ],
+    "variants": {
+      "facebook": "Du Lịch\n\nNội dung này được chuẩn bị dành cho khách hàng Việt Nam từ 22-40 tuổi.\n\nNhắn tin để nhận tư vấn",
+      "threads": "Du Lịch\n\nBạn quan tâm nhất điều gì về chủ đề này?\n\nNhắn tin để nhận tư vấn",
+      "youtube": "Du Lịch\n\nVideo dành cho khách hàng Việt Nam từ 22-40 tuổi. Nhắn tin để nhận tư vấn"
+    },
+    "platforms": [
+      "facebook",
+      "threads",
+      "youtube"
+    ],
+    "facebookPageId": "100081742411864",
+    "facebookPageName": "Page đã cấu hình",
+    "youtubeFormat": "video",
+    "scheduleAt": null,
+    "mediaUrl": "",
+    "results": [
+      {
+        "platform": "facebook",
+        "ok": true,
+        "dryRun": true,
+        "data": {
+          "endpoint": "/100081742411864/feed",
+          "body": {
+            "message": "Du Lịch\n\nNội dung này được chuẩn bị dành cho khách hàng Việt Nam từ 22-40 tuổi.\n\nNhắn tin để nhận tư vấn\n\n#Lich #CapNhat",
+            "pageId": "100081742411864",
+            "pageName": "Page đã cấu hình"
+          }
+        }
+      },
+      {
+        "platform": "threads",
+        "ok": true,
+        "dryRun": true,
+        "data": {
+          "endpoint": "/:threads-user-id/threads -> /threads_publish",
+          "body": {
+            "media_type": "TEXT",
+            "text": "Du Lịch\n\nBạn quan tâm nhất điều gì về chủ đề này?\n\nNhắn tin để nhận tư vấn\n\n#Lich #CapNhat"
+          },
+          "username": ""
+        }
+      },
+      {
+        "platform": "youtube",
+        "ok": true,
+        "dryRun": true,
+        "data": {
+          "endpoint": "/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+          "body": {
+            "snippet": {
+              "title": "Du Lịch",
+              "description": "Du Lịch\n\nVideo dành cho khách hàng Việt Nam từ 22-40 tuổi. Nhắn tin để nhận tư vấn\n\n#Lich #CapNhat",
+              "tags": [
+                "Lich",
+                "CapNhat"
+              ]
+            },
+            "status": {
+              "privacyStatus": "public"
+            }
+          },
+          "note": "Dry run: chua tao video tren YouTube."
+        }
+      }
+    ]
+  }
+]

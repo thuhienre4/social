@@ -1,0 +1,18 @@
+{
+  "name": "Social Admin – Quản lý nội dung mạng xã hội",
+  "short_name": "Social Admin",
+  "description": "Viết nội dung bằng AI, quản lý và lên lịch bài đăng đa nền tảng.",
+  "lang": "vi-VN",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f5f7",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

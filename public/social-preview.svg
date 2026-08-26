@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Social Admin">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0b2730"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1050" cy="90" r="250" fill="#16a394" opacity=".25"/>
+  <circle cx="1090" cy="570" r="330" fill="#e05a3f" opacity=".18"/>
+  <rect x="88" y="86" width="72" height="72" rx="18" fill="#13a394"/>
+  <path d="M108 110h32M108 122h24M108 134h18" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+  <text x="184" y="139" fill="#fff" font-family="Arial, sans-serif" font-size="44" font-weight="700">Social Admin</text>
+  <text x="88" y="280" fill="#fff" font-family="Arial, sans-serif" font-size="68" font-weight="700">Viết và lên lịch bài đăng</text>
+  <text x="88" y="360" fill="#fff" font-family="Arial, sans-serif" font-size="68" font-weight="700">đa nền tảng bằng AI</text>
+  <text x="88" y="450" fill="#d9eeea" font-family="Arial, sans-serif" font-size="30">Facebook · Threads · TikTok · YouTube</text>
+</svg>
